@@ -358,5 +358,29 @@
   "url": "./articles/how-to-finish-a-project-neatly-40.html",
   "keywords": "finishing crochet neatly",
   "image": "./images/articles/how-to-finish-a-project-neatly-40-1.webp"
+ },
+ {
+  "title": "Learn to Crochet in Four Weeks",
+  "summary": "A plan for complete beginners with one finished object a week.",
+  "category": "Crochet Basics",
+  "categoryUrl": "./categories/crochet-basics.html",
+  "url": "./learn-to-crochet.html",
+  "keywords": "start beginner plan course"
+ },
+ {
+  "title": "Crochet Circle Pattern Generator",
+  "summary": "Write a flat circle pattern for any size.",
+  "category": "Calculators",
+  "categoryUrl": "./crochet-tools-calculators.html",
+  "url": "./crochet-circle-pattern-generator.html",
+  "keywords": "round coaster hat increase calculator"
+ },
+ {
+  "title": "Crochet Calculators",
+  "summary": "Gauge, yarn, blanket size, hooks and US/UK terms.",
+  "category": "Calculators",
+  "categoryUrl": "./crochet-tools-calculators.html",
+  "url": "./crochet-tools-calculators.html",
+  "keywords": "gauge yarn skeins calculator hook conversion"
  }
 ]
