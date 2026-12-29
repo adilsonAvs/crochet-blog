@@ -1,7 +1,7 @@
 [
  {
   "title": "How to Hold a Crochet Hook and Yarn as a Beginner",
-  "summary": "Two grips, three ways to wrap the yarn, and a five-minute exercise to find the pair that suits your hands.",
+  "summary": "Start with whichever grip your hand falls into. The yarn hand has more effect on your stitches, and that's where most of this page goes.",
   "category": "Crochet Basics",
   "categoryUrl": "./categories/crochet-basics.html",
   "url": "./articles/how-to-hold-a-hook-and-yarn-as-a-beginner-01.html",
@@ -10,7 +10,7 @@
  },
  {
   "title": "How to Make a Slip Knot for Crochet",
-  "summary": "Four moves, one quick test, and what to do when the loop locks up or falls off the hook.",
+  "summary": "A loop you can resize, made from one fold of yarn. Includes how to check you pulled the right strand.",
   "category": "Crochet Basics",
   "categoryUrl": "./categories/crochet-basics.html",
   "url": "./articles/how-to-make-a-slip-knot-for-crochet-02.html",
@@ -28,7 +28,7 @@
  },
  {
   "title": "How to Single Crochet: A Step-by-Step Beginner Guide",
-  "summary": "The stitch behind most amigurumi, dishcloths and sturdy bags, explained from the first row to the second and beyond.",
+  "summary": "US single crochet, worked on a small practice piece you can finish in one sitting.",
   "category": "Crochet Basics",
   "categoryUrl": "./categories/crochet-basics.html",
   "url": "./articles/how-to-single-a-step-by-step-beginner-guide-04.html",
@@ -37,7 +37,7 @@
  },
  {
   "title": "How to Count Crochet Chains and Stitches",
-  "summary": "What to count, what to ignore, and how to count rows you finished last week.",
+  "summary": "The loop on your hook doesn't count, and neither does the slip knot. After that it depends on the stitch.",
   "category": "Crochet Basics",
   "categoryUrl": "./categories/crochet-basics.html",
   "url": "./articles/how-to-count-chains-and-stitches-05.html",
@@ -46,7 +46,7 @@
  },
  {
   "title": "How to Turn Your Work at the End of a Crochet Row",
-  "summary": "How many chains, which way to turn, and exactly where the next stitch goes.",
+  "summary": "The turn itself is easy. What matters is the height of the chain and where the next stitch goes.",
   "category": "Crochet Basics",
   "categoryUrl": "./categories/crochet-basics.html",
   "url": "./articles/how-to-turn-your-work-at-the-end-of-a-row-06.html",
@@ -55,7 +55,7 @@
  },
  {
   "title": "How to Read Basic Crochet Pattern Abbreviations",
-  "summary": "A table to keep beside you, and four pattern lines translated into plain English.",
+  "summary": "About fifteen abbreviations cover most beginner patterns. They're all here, with real lines decoded.",
   "category": "Crochet Basics",
   "categoryUrl": "./categories/crochet-basics.html",
   "url": "./articles/how-to-read-basic-pattern-abbreviations-07.html",
@@ -64,7 +64,7 @@
  },
  {
   "title": "How to Keep Crochet Edges Straight as a Beginner",
-  "summary": "Three habits that keep a rectangle rectangular, and a cleaner edge for double crochet.",
+  "summary": "Crooked sides nearly always come from the first or last stitch of a row. Here's how to keep hold of both.",
   "category": "Crochet Basics",
   "categoryUrl": "./categories/crochet-basics.html",
   "url": "./articles/how-to-keep-edges-straight-as-a-beginner-08.html",
@@ -82,7 +82,7 @@
  },
  {
   "title": "How to Make a Double Crochet Stitch",
-  "summary": "One yarn over, two pull-throughs, and the stitch behind every classic granny square.",
+  "summary": "The tall stitch used in granny squares and light blankets, called treble in UK patterns.",
   "category": "Stitches & Techniques",
   "categoryUrl": "./categories/stitches-and-techniques.html",
   "url": "./articles/how-to-make-a-double-stitch-10.html",
@@ -91,7 +91,7 @@
  },
  {
   "title": "How to Make a Treble Crochet Stitch",
-  "summary": "Two wraps before you start, three pulls to finish, and tips for keeping such a tall stitch upright.",
+  "summary": "A double crochet with one more wrap. The steps are easy, and keeping it from flopping takes a bit of care.",
   "category": "Stitches & Techniques",
   "categoryUrl": "./categories/stitches-and-techniques.html",
   "url": "./articles/how-to-make-a-treble-stitch-11.html",
@@ -100,7 +100,7 @@
  },
  {
   "title": "How to Work in the Round in Crochet",
-  "summary": "How to start, how to keep a circle flat, and the difference between a spiral and a joined round.",
+  "summary": "Hats, coasters and toys all start from a small ring. This is how to begin one and keep it flat.",
   "category": "Stitches & Techniques",
   "categoryUrl": "./categories/stitches-and-techniques.html",
   "url": "./articles/how-to-work-in-the-round-in-crochet-12.html",
@@ -109,7 +109,7 @@
  },
  {
   "title": "How to Crochet in Rows vs. Rounds",
-  "summary": "What changes when you turn, what changes when you don't, and how to choose for your own project.",
+  "summary": "Turning after every row changes the look of the fabric, the seam and even how stripes behave.",
   "category": "Stitches & Techniques",
   "categoryUrl": "./categories/stitches-and-techniques.html",
   "url": "./articles/how-to-in-rows-vs-rounds-13.html",
@@ -123,7 +123,7 @@
   "categoryUrl": "./categories/stitches-and-techniques.html",
   "url": "./articles/how-to-change-colors-in-crochet-14.html",
   "keywords": "changing yarn colors",
-  "image": "./images/articles/how-to-change-colors-in-crochet-14-1.webp"
+  "image": "./images/photos/color-stripes-blanket.webp"
  },
  {
   "title": "How to Join New Yarn in Crochet",
@@ -136,7 +136,7 @@
  },
  {
   "title": "How to Weave in Yarn Ends Neatly",
-  "summary": "Six inches of tail, three changes of direction, and a stretch test before you cut.",
+  "summary": "Leave at least 6 inches of yarn and weave it in more than one direction. That's most of the job.",
   "category": "Stitches & Techniques",
   "categoryUrl": "./categories/stitches-and-techniques.html",
   "url": "./articles/how-to-weave-in-yarn-ends-neatly-16.html",
@@ -150,20 +150,20 @@
   "categoryUrl": "./categories/tools-yarn-and-materials.html",
   "url": "./articles/what-hook-size-should-a-beginner-use-17.html",
   "keywords": "crochet hook size chart",
-  "image": "./images/articles/what-hook-size-should-a-beginner-use-17-1.webp"
+  "image": "./images/photos/crochet-hooks-sizes.webp"
  },
  {
   "title": "How to Choose Yarn for Your First Crochet Project",
-  "summary": "Smooth, light-colored, worsted weight. What that means on the shelf, and which yarns to leave there for now.",
+  "summary": "Look for a smooth, light-colored, medium-weight yarn that doesn't cost much.",
   "category": "Tools, Yarn & Materials",
   "categoryUrl": "./categories/tools-yarn-and-materials.html",
   "url": "./articles/how-to-choose-yarn-for-your-first-project-18.html",
   "keywords": "beginner yarn choice",
-  "image": "./images/articles/how-to-choose-yarn-for-your-first-project-18-1.webp"
+  "image": "./images/photos/hook-5-5-mm-yarn.webp"
  },
  {
   "title": "What Do Yarn Weight Labels Mean?",
-  "summary": "The number in the little skein symbol, explained, with a chart and a way to identify mystery yarn.",
+  "summary": "The number on the skein symbol is the thickness of the strand. It has nothing to do with grams.",
   "category": "Tools, Yarn & Materials",
   "categoryUrl": "./categories/tools-yarn-and-materials.html",
   "url": "./articles/what-do-yarn-weight-labels-mean-19.html",
@@ -172,12 +172,12 @@
  },
  {
   "title": "How to Read a Yarn Label for Crochet",
-  "summary": "What each symbol means, which three to check in the shop, and what to keep afterward.",
+  "summary": "Check the weight number, the yards and the dye lot before you pay. The rest can wait until you're home.",
   "category": "Tools, Yarn & Materials",
   "categoryUrl": "./categories/tools-yarn-and-materials.html",
   "url": "./articles/how-to-read-a-yarn-label-for-crochet-20.html",
   "keywords": "reading yarn labels",
-  "image": "./images/articles/how-to-read-a-yarn-label-for-crochet-20-1.webp"
+  "image": "./images/covers/yarn-label-example.webp"
  },
  {
   "title": "What Is Crochet Gauge and How Do You Measure It?",
@@ -186,7 +186,7 @@
   "categoryUrl": "./categories/tools-yarn-and-materials.html",
   "url": "./articles/what-is-gauge-and-how-do-you-measure-it-21.html",
   "keywords": "crochet gauge swatch",
-  "image": "./images/articles/what-is-gauge-and-how-do-you-measure-it-21-1.webp"
+  "image": "./images/covers/gauge-swatch-ruler.webp"
  },
  {
   "title": "How Much Yarn Do You Need for a Crochet Project?",
@@ -199,7 +199,7 @@
  },
  {
   "title": "Best Crochet Tools for Beginners: What You Actually Need",
-  "summary": "Five things to start, four that earn their place later, and a few to leave on the shelf.",
+  "summary": "You can finish a scarf, a dishcloth or a blanket with five inexpensive things.",
   "category": "Tools, Yarn & Materials",
   "categoryUrl": "./categories/tools-yarn-and-materials.html",
   "url": "./articles/best-tools-for-beginners-what-you-actually-need-23.html",
@@ -208,7 +208,7 @@
  },
  {
   "title": "How to Store Crochet Yarn and Supplies",
-  "summary": "Where to keep yarn, how to protect wool from moths, and the note that saves an abandoned project.",
+  "summary": "Keep yarn dry and out of the sun, seal up the wool, and leave yourself a note.",
   "category": "Tools, Yarn & Materials",
   "categoryUrl": "./categories/tools-yarn-and-materials.html",
   "url": "./articles/how-to-store-yarn-and-supplies-24.html",
@@ -217,12 +217,12 @@
  },
  {
   "title": "Easy Crochet Scarf Pattern for Beginners (Single Crochet)",
-  "summary": "One stitch, 21 stitches wide, about 6 by 60 inches. Everything you need is on this page.",
+  "summary": "A single crochet scarf, 21 stitches wide and about 6 by 60 inches. One row, repeated.",
   "category": "Beginner Projects",
   "categoryUrl": "./categories/beginner-projects.html",
   "url": "./articles/easy-scarf-pattern-for-beginners-25.html",
   "keywords": "easy beginner scarf pattern",
-  "image": "./images/articles/easy-scarf-pattern-for-beginners-25-1.webp"
+  "image": "./images/photos/striped-crochet-scarf.webp"
  },
  {
   "title": "Simple Crochet Dishcloth Pattern for Beginners",
@@ -231,7 +231,7 @@
   "categoryUrl": "./categories/beginner-projects.html",
   "url": "./articles/how-to-a-simple-dishcloth-26.html",
   "keywords": "crochet dishcloth pattern",
-  "image": "./images/articles/how-to-a-simple-dishcloth-26-1.webp"
+  "image": "./images/photos/single-crochet-squares.webp"
  },
  {
   "title": "How to Crochet a Granny Square: Beginner Pattern",
@@ -240,7 +240,7 @@
   "categoryUrl": "./categories/beginner-projects.html",
   "url": "./articles/how-to-a-beginner-friendly-granny-square-27.html",
   "keywords": "granny square pattern",
-  "image": "./images/articles/how-to-a-beginner-friendly-granny-square-27-1.webp"
+  "image": "./images/photos/granny-square-blanket.webp"
  },
  {
   "title": "Beginner Crochet Washcloth Pattern in Half Double Crochet",
@@ -249,7 +249,7 @@
   "categoryUrl": "./categories/beginner-projects.html",
   "url": "./articles/how-to-a-basic-washcloth-28.html",
   "keywords": "crochet washcloth pattern",
-  "image": "./images/articles/how-to-a-basic-washcloth-28-1.webp"
+  "image": "./images/covers/washcloth-size.webp"
  },
  {
   "title": "Easy Crochet Headband Pattern: Ribbed Ear Warmer",
@@ -258,7 +258,7 @@
   "categoryUrl": "./categories/beginner-projects.html",
   "url": "./articles/how-to-make-a-simple-headband-29.html",
   "keywords": "crochet headband pattern",
-  "image": "./images/articles/how-to-make-a-simple-headband-29-1.webp"
+  "image": "./images/covers/headband-size.webp"
  },
  {
   "title": "Easy Crochet Coaster Pattern: Flat Circle in Single Crochet",
@@ -267,20 +267,20 @@
   "categoryUrl": "./categories/beginner-projects.html",
   "url": "./articles/how-to-a-beginner-friendly-coaster-30.html",
   "keywords": "crochet coaster pattern",
-  "image": "./images/articles/how-to-a-beginner-friendly-coaster-30-1.webp"
+  "image": "./images/photos/round-crochet-motifs.webp"
  },
  {
   "title": "Easy Crochet Blanket Pattern for Beginners (3 Sizes)",
-  "summary": "One row to memorize, three sizes to choose from, and the maths to make your own.",
+  "summary": "Half double crochet from edge to edge, with stitch counts for a baby, lap or throw size.",
   "category": "Beginner Projects",
   "categoryUrl": "./categories/beginner-projects.html",
   "url": "./articles/how-to-a-simple-blanket-as-a-beginner-31.html",
   "keywords": "beginner blanket planning",
-  "image": "./images/articles/how-to-a-simple-blanket-as-a-beginner-31-1.webp"
+  "image": "./images/photos/rolled-crochet-blanket.webp"
  },
  {
   "title": "How to Choose Your First Crochet Project",
-  "summary": "Seven good first projects compared, and three questions to narrow them down.",
+  "summary": "A cotton dishcloth is the safest first choice. Here's how it compares with six others.",
   "category": "Beginner Projects",
   "categoryUrl": "./categories/beginner-projects.html",
   "url": "./articles/how-to-choose-your-first-project-32.html",
@@ -289,12 +289,12 @@
  },
  {
   "title": "How to Read a Crochet Pattern Step by Step",
-  "summary": "What each section is for, and one real row taken apart stitch by stitch.",
+  "summary": "Read it through once before you start. Then take confusing rows apart with a little arithmetic.",
   "category": "Patterns & Troubleshooting",
   "categoryUrl": "./categories/patterns-and-troubleshooting.html",
   "url": "./articles/how-to-read-a-pattern-step-by-step-33.html",
   "keywords": "reading written crochet patterns",
-  "image": "./images/articles/how-to-read-a-pattern-step-by-step-33-1.webp"
+  "image": "./images/covers/pattern-row-parts.webp"
  },
  {
   "title": "How to Read a Crochet Chart as a Beginner",
@@ -321,11 +321,11 @@
   "categoryUrl": "./categories/patterns-and-troubleshooting.html",
   "url": "./articles/why-is-my-project-getting-wider-or-narrower-36.html",
   "keywords": "uneven crochet edges",
-  "image": "./images/articles/why-is-my-project-getting-wider-or-narrower-36-1.webp"
+  "image": "./images/covers/shape-causes.webp"
  },
  {
   "title": "How to Fix Common Crochet Mistakes",
-  "summary": "Nine mistakes, how to repair each one, and which are safe to ignore.",
+  "summary": "Most mistakes can be fixed where you are, without undoing hours of work.",
   "category": "Patterns & Troubleshooting",
   "categoryUrl": "./categories/patterns-and-troubleshooting.html",
   "url": "./articles/how-to-fix-common-mistakes-37.html",
@@ -348,11 +348,11 @@
   "categoryUrl": "./categories/patterns-and-troubleshooting.html",
   "url": "./articles/how-to-block-a-project-39.html",
   "keywords": "blocking crochet fabric",
-  "image": "./images/articles/how-to-block-a-project-39-1.webp"
+  "image": "./images/photos/blocking-board-squares.webp"
  },
  {
   "title": "How to Finish a Crochet Project Neatly",
-  "summary": "The last hour of a project decides how handmade it looks. Here's what to do with it.",
+  "summary": "How to end the yarn, join pieces and add an edge so a project looks finished.",
   "category": "Patterns & Troubleshooting",
   "categoryUrl": "./categories/patterns-and-troubleshooting.html",
   "url": "./articles/how-to-finish-a-project-neatly-40.html",
