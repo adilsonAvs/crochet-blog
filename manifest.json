@@ -1,9 +1,15 @@
 {
   "name": "Cozy Crochet Trail",
-  "short_name": "Crochet Corner",
-  "start_url": "./index.html",
+  "short_name": "Crochet Trail",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#fbf9f4",
   "theme_color": "#416e60",
-  "icons": []
+  "icons": [
+    {
+      "src": "/images/interface/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
 }
